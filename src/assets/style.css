@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, Arial, sans-serif;
+  }
+
+body {
+background: #fff8f0;
+color: #2d1e12;
+}
+
+.app {
+min-height: 100vh;
+}
+
+.header {
+background: #4b2e1f;
+color: white;
+padding: 25px 8%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.header h1 {
+font-size: 32px;
+}
+
+.header p {
+color: #f5d6b4;
+}
+
+.wishlist {
+background: #ffb703;
+color: #2d1e12;
+padding: 12px 18px;
+border-radius: 30px;
+font-weight: bold;
+border: none;
+cursor: pointer;
+width: auto;
+transition: all 0.3s ease;
+}
+
+.wishlist:hover {
+transform: scale(1.05);
+}
+
+.wishlist-panel {
+background: white;
+margin: 25px 8% 0;
+padding: 25px;
+border-radius: 18px;
+box-shadow: 0 10px 25px rgba(75, 46, 31, 0.15);
+}
+
+.wishlist-panel h2 {
+color: #4b2e1f;
+margin-bottom: 15px;
+}
+
+.wishlist-item {
+background: #fff0d9;
+padding: 15px;
+margin-top: 12px;
+border-radius: 12px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.wishlist-item h3 {
+color: #4b2e1f;
+margin-bottom: 5px;
+}
+
+.wishlist-item p {
+color: #7a5c48;
+}
+
+.wishlist-item button {
+width: auto;
+border: none;
+background: #c0392b;
+color: white;
+padding: 10px 14px;
+border-radius: 10px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.wishlist-item button:hover {
+background: #a93226;
+}
+
+.clear-btn {
+margin-top: 15px;
+width: auto;
+border: none;
+background: #c0392b;
+color: white;
+padding: 12px 18px;
+border-radius: 10px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.clear-btn:hover {
+background: #a93226;
+}
+
+.hero {
+text-align: center;
+padding: 60px 20px;
+background: linear-gradient(135deg, #fff0d9, #ffd8a8);
+}
+
+.hero h2 {
+font-size: 38px;
+margin-bottom: 10px;
+}
+
+.hero p {
+margin-bottom: 25px;
+color: #6b4f3f;
+}
+
+.hero button {
+border: none;
+background: #d35400;
+color: white;
+padding: 13px 22px;
+border-radius: 30px;
+cursor: pointer;
+font-weight: bold;
+transition: 0.3s;
+}
+
+.hero button:hover {
+background: #a84300;
+transform: translateY(-3px);
+}
+
+.course-grid {
+padding: 50px 8%;
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+}
+
+@media (max-width: 900px) {
+.course-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+
+.header {
+flex-direction: column;
+gap: 20px;
+text-align: center;
+}
+}
+
+@media (max-width: 600px) {
+.course-grid {
+grid-template-columns: 1fr;
+}
+
+.hero h2 {
+font-size: 28px;
+}
+
+.wishlist-item {
+flex-direction: column;
+gap: 15px;
+text-align: center;
+}
+}
